@@ -176,4 +176,22 @@ Não coloque chaves de API, senhas, tokens ou outros segredos no código, no `RE
 
 ## Licença
 
-Licença ainda não definida. Não distribuir o projeto como software de código aberto antes de escolher e adicionar uma licença.
+O TARS HUB é um projeto de código-fonte disponível (*source-available*), distribuído sob os termos da **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/)**.
+
+Essa licença permite que a comunidade:
+
+- Consulte e estude o código-fonte.
+- Modifique o projeto e crie versões derivadas.
+- Compartilhe cópias e modificações gratuitamente.
+
+**Restrições:**
+
+- O uso comercial por terceiros não é permitido, conforme os termos da licença.
+- As redistribuições devem preservar os avisos de direitos autorais e a licença.
+- Algumas instituições, incluindo organizações educacionais e governamentais, possuem permissões específicas previstas na licença.
+
+**Titular dos direitos autorais:** Guilherme Souza Andrade.
+
+O objetivo é disponibilizar o TARS HUB gratuitamente para a comunidade, incentivando o aprendizado, a colaboração e a evolução do projeto sem autorizar sua exploração comercial por terceiros.
+
+> **Observação:** a PolyForm Noncommercial não é uma licença reconhecida como *Open Source* pela Open Source Initiative (OSI), pois restringe usos comerciais. Portanto, o TARS HUB é um projeto *source-available*, e não formalmente *open source*.
